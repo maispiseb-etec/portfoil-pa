@@ -334,3 +334,14 @@ if __name__ == '__main__':
             menu_principal()
         except (KeyboardInterrupt, EOFError):
             print('\nLoja encerrada.')
+# ------------------------------------------------------#
+#                Declaração de uso de IA                #
+# - Qual ferramenta foi utilizada : CODEX OPEN IA       #
+# - Em qual etapa ou parte do trabalho foi utilizada:   #
+# - Analise do codigo, correção de erros, ideias        #
+# - Para qual finalidade foi utilizada: Aprender a usar #
+# - Json, ajudar a interpretar codigos, organizar codigo#
+# - Como o grupo verificou ou validou o resultado:      #
+# - Testando o codigo e vendo se as ideias da IA batiam #
+# - com a ideia proposta no programa                    #
+#-------------------------------------------------------#
